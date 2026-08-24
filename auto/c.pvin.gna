@@ -1,0 +1,11 @@
+NDIM=   15, IPS =    1, IRS =   0, ILP =   1
+ICP =  [6]                       # PAR(6) = gna    (C: par[5])
+NTST=   50, NCOL=   4, IAD =    3
+EPSL= 1e-07, EPSU= 1e-07, EPSS= 1e-05
+ITMX=    8, ITNW=    7, NWTN=    3, JAC=    0
+NPAR=   37
+NBC =    0, NINT=    0
+DS  =  0.1, DSMIN=  1e-4, DSMAX=  1.0, IADS=   1
+NMX =  5000, NPR =  200, MXBF=   10, IID =    2
+IPLT=    0
+UZSTOP= {6: [100.0, 200.0]}
